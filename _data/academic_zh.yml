@@ -86,7 +86,7 @@ publications:
 experience:
   - org: 蚂蚁集团（Ant Group）
     url: https://www.antgroup.com/
-    logo: /assets/img/logos/antgroup.svg
+    logo: /assets/img/logos/antgroup.png
     logo_alt: Ant Group Logo
     role: 研究实习生
     period: "2026年11月 &ndash; 至今"
@@ -95,7 +95,7 @@ experience:
 
   - org: 南京大学 LAMDA 研究所（LAMDA Group, Nanjing University）
     url: https://www.lamda.nju.edu.cn/
-    logo: /assets/img/logos/lamda.svg
+    logo: /assets/img/logos/lamda.jpg
     logo_alt: LAMDA Group Logo
     role: 科研实习
     period: "2024年9月 &ndash; 至今"
@@ -107,8 +107,8 @@ experience:
 
   - org: 南京大学物理智能实验室（Physical Intelligence Lab, NJU-PIL，原 NJU-3DV 实验室）
     url: http://zhuhao.cc/home/
-    logo: /assets/img/logos/nju-pil.svg
-    logo_alt: NJU Physical Intelligence Lab Logo
+    logo: /assets/img/logos/nju.png
+    logo_alt: Nanjing University Logo
     role: 本科生科研
     period: "2024年9月 &ndash; 2025年11月"
     advisor_label: 指导教师
