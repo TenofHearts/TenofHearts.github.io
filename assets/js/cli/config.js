@@ -2,7 +2,6 @@ export const cliConfig = {
   selectors: {
     root: '[data-cli-root]',
     transcript: '[data-cli-transcript]',
-    aboutContent: '[data-cli-about-content]',
     prompt: '[data-cli-prompt]',
     input: '[data-cli-input]',
     index: '[data-cli-index]',

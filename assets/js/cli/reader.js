@@ -25,7 +25,3 @@ export async function renderPost(post, document = globalThis.document) {
   source.innerHTML = await response.text();
   return renderContent(post.link.textContent, source.content, new URL(post.sourceUrl, document.baseURI), document);
 }
-
-export function renderAbout(title, template, url, document = globalThis.document) {
-  return renderContent(title, template.content, url, document);
-}

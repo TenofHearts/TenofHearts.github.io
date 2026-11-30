@@ -25,14 +25,12 @@ navbar-links:
   友情链接: 
       - byml: "https://blog.201407.xyz"
       - Jianuo Cao: "https://jianuocao.github.io/"
-  作者主页: "https://tenofhearts.github.io/zh/"
 
 navbar-links-en:
   About Me: "/"
   Friendly Links: 
       - byml: "https://blog.201407.xyz"
       - Jianuo Cao: "https://jianuocao.github.io/"
-  Author's home: "https://tenofhearts.github.io"
 
 ################
 # --- Logo --- #
