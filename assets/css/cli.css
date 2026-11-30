@@ -27,9 +27,7 @@ html, body { min-height: 100%; margin: 0; background: var(--cli-background); }
 .cli-transcript { min-height: 0; }
 .cli-banner { color: var(--cli-subtle); margin: 0 0 1.25rem; }
 .cli-prompt { position: sticky; bottom: 0; padding-top: .2rem; margin-top: 0; background: var(--cli-background); }
-.cli-prompt input, .cli-prompt button { font: inherit; background: transparent; }
-.cli-prompt input { min-width: 0; flex: 1; color: var(--cli-foreground); border: 0; outline: none; caret-color: var(--cli-accent); }
-.cli-prompt button { cursor: pointer; border: 0; padding: 0 .2rem; }
+.cli-prompt input { font: inherit; background: transparent; min-width: 0; flex: 1; color: var(--cli-foreground); border: 0; outline: none; caret-color: var(--cli-accent); }
 .cli-command-line { color: var(--cli-command); margin: .8rem 0 .2rem; white-space: pre-wrap; }
 .cli-command-output { margin: 0 0 1rem; }
 .cli-text-output { color: var(--cli-subtle); white-space: pre-wrap; font: inherit; }

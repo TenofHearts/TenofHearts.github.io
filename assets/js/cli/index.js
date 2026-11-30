@@ -78,4 +78,10 @@ root.querySelector(cliConfig.selectors.transcript).onclick = event => {
   input.value = link.dataset.cliCommand;
   form.requestSubmit();
 };
+document.addEventListener('click', event => {
+  if (form.hidden) return;
+  if (window.getSelection()?.toString()) return;
+  if (event.target.closest('a, button, input, dialog')) return;
+  input.focus();
+});
 input.focus();

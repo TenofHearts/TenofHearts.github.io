@@ -35,8 +35,8 @@ research_goals:
     text: Making large language models and agents more reliable, accurate, and faithful under real-world constraints.
   - label: Lightweight Models for Vertical Domains
     text: Building efficient, lightweight LLMs tailored to specialized vertical fields.
-  - label: Meaningful &amp; Helpful Research
-    text: Creating work that addresses genuine needs and delivers practical value.
+  - label: Meaningful Research
+    text: Pursuing genuinely interesting questions that expand human knowledge while also being truly helpful.
 
 section_titles:
   news: Recent News
