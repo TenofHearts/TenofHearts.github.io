@@ -145,9 +145,9 @@ layout: page
 {% assign info_path = "_posts/" | append: page.category_name | append: "/_info.md" %}
 {% assign category_info = site.pages | where: "path", info_path | first %}
 
-{% assign home_url = '/' %}
-{% if site.active_lang == 'en' %}
-{% assign home_url = '/en/' %}
+{% assign home_url = '/gui/' %}
+{% if site.active_lang == 'zh' %}
+{% assign home_url = '/zh/gui/' %}
 {% endif %}
 <a href="{{ home_url | relative_url }}" class="back-link">← {% if site.active_lang == "en" %}Back{% else %}返回{% endif
     %}</a>

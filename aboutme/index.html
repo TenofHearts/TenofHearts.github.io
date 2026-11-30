@@ -1,0 +1,18 @@
+---
+layout: null
+permalink: /aboutme/
+---
+{% assign target_url = '/' %}
+{% if site.active_lang == 'zh' %}{% assign target_url = '/zh/' %}{% endif %}
+<!doctype html>
+<html lang="{{ site.active_lang }}">
+  <head>
+    <meta charset="utf-8">
+    <meta http-equiv="refresh" content="0; url={{ target_url | relative_url }}">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>{{ site.author }}</title>
+  </head>
+  <body>
+    <p><a href="{{ target_url | relative_url }}">Redirecting to homepage...</a></p>
+  </body>
+</html>

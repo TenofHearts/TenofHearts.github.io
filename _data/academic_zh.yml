@@ -1,0 +1,146 @@
+title: 叶晋 | Jin Ye
+profile_name: 叶晋 (Jin Ye)
+affiliation: 南京大学 · 智能科学与技术学院
+email: yej@smail.nju.edu.cn
+x_url: https://x.com/YeJyn80650
+photo: /assets/img/jinye.jpg
+blog_label: 博客
+switch_label: EN
+switch_url: /
+blog_url: /zh/gui/
+footer_prefix: "页面模板参考 "
+footer_link_text: "Jon Barron"
+footer_suffix: "。"
+
+nav_sections:
+  - id: news
+    label: 最新动态
+  - id: publications
+    label: 论文与研究
+  - id: experience
+    label: 科研与实习
+  - id: education
+    label: 教育背景
+  - id: service
+    label: 学术服务
+  - id: honors
+    label: 荣誉奖项
+
+bio:
+  - '我目前是<strong>南京大学</strong>智能科学与技术学院本科生（2023 &ndash; 2027），并将于 2027 年在南京大学智能科学与技术学院 <a href="https://www.lamda.nju.edu.cn/" target="_blank" rel="noopener noreferrer">LAMDA 研究所</a>攻读博士学位，导师为<a href="https://www.lamda.nju.edu.cn/guolz/" target="_blank" rel="noopener noreferrer">郭兰哲教授</a>。'
+  - '我的研究兴趣涵盖<strong>大模型智能体（LLM Agents）</strong>、<strong>神经符号与多模态推理</strong>以及<strong>表格基础模型（TFM）</strong>，核心研究目标包括：'
+
+research_goals:
+  - label: 提升大模型的可信度与准确性
+    text: 增强大语言模型与智能体在真实复杂约束下的可靠性与准确度。
+  - label: 面向垂直领域的轻量化大模型
+    text: 探索高效、轻量化且贴合特定行业与垂直场景的大模型方法。
+  - label: 做有意义且真正有用的研究
+    text: 立足真实需求，让研究工作产生切实的实用价值。
+
+section_titles:
+  news: 最新动态
+  publications: 论文与研究
+  experience: 科研与实习经历
+  education: 教育背景
+  service: 学术服务
+  honors: 荣誉奖项
+
+news:
+  - date: "01/2026"
+    text: '<em>Mind the Gap to Trustworthy LLM Agents: A Systematic Evaluation on Constraint Satisfaction for Real-World Travel Planning</em> 被 <strong>AAAI 2026 TrustAgent Workshop</strong> 录用，并获得 <strong>Best Student Paper Award</strong>！'
+  - date: "07/2025"
+    text: '<em>NeSyGeo: A Neuro-Symbolic Framework for Multimodal Geometric Reasoning Data Generation</em> 被 <strong>ICML 2025 AI4Math Workshop</strong> 录用！'
+
+publications:
+  - title: "PFN as Policy：基于 TabPFN 的游戏决策与控制"
+    role: 共同第一作者
+    venue: 在研工作
+    date: "2026年9月 &ndash; 至今"
+    description: "探索将冻结的表格基础模型（TabPFN）直接作为决策策略，在不更新模型权重的情况下利用上下文学习执行 Pong、贪吃蛇、五子棋等离散游戏与连续控制任务，并研究结合教师示范与自主交互经验的上下文策略适应。"
+
+  - title: "GeoReasoner：基于经验驱动的多智能体几何推理框架"
+    role: 第二作者
+    venue: 研究论文
+    date: "2026年3月 &ndash; 2026年7月"
+    description: "面向多模态几何推理，结合经验检索与多智能体协作，从历史解题轨迹中提炼代码技能与“条件—动作—原理”经验，构建规划、Python/SymPy 与视觉工具执行及评判仲裁流程，并在 MathVista、MathVision 与 MathVerse 上开展评估。"
+
+  - title: "SkillBrowser: Selective Skill Exposure for Scalable Skill-Using Agents"
+    role: 第一作者
+    venue: 研究论文
+    date: "2026年3月 &ndash; 2026年5月"
+    description: "聚焦大规模技能库下的智能体上下文管理问题，提出选择性技能暴露（SSE）、由 LLM 自主决策的 Meta-Skill 管理机制，以及融合稀疏与稠密检索的 SkillGrep，实现按需技能发现与加载。"
+
+  - title: "Mind the Gap to Trustworthy LLM Agents: A Systematic Evaluation on Constraint Satisfaction for Real-World Travel Planning"
+    role: 共同第一作者
+    venue: AAAI 2026 TrustAgent Workshop
+    award: Best Student Paper Award
+    description: "以真实旅行规划为场景，将规划过程分解为约束理解、信息获取与约束下推理，搭建统一框架复现并对比通用智能体、多智能体与神经符号方法，分析通用性与领域适应性的权衡及可靠性提升路径。"
+
+  - title: "NeSyGeo: A Neuro-Symbolic Framework for Multimodal Geometric Reasoning Data Generation"
+    role: 共同第一作者
+    venue: ICML 2025 AI4Math Workshop
+    date: "2025"
+    description: "结合几何领域专用语言与多模态合成生成丰富的几何图形与推理问答数据，用于多模态大模型的监督微调（SFT）与强化学习（RL）微调，提升模型的几何推理能力。"
+
+experience:
+  - org: 蚂蚁集团（Ant Group）
+    url: https://www.antgroup.com/
+    logo: /assets/img/logos/antgroup.svg
+    logo_alt: Ant Group Logo
+    role: 研究实习生
+    period: "2026年11月 &ndash; 至今"
+    topics_label: 研究方向
+    topics: "表格基础模型（Tabular Foundation Models, TFM）。"
+
+  - org: 南京大学 LAMDA 研究所（LAMDA Group, Nanjing University）
+    url: https://www.lamda.nju.edu.cn/
+    logo: /assets/img/logos/lamda.svg
+    logo_alt: LAMDA Group Logo
+    role: 科研实习
+    period: "2024年9月 &ndash; 至今"
+    advisor_label: 指导教师
+    advisor: 郭兰哲教授
+    advisor_url: https://www.lamda.nju.edu.cn/guolz/
+    topics_label: 研究方向
+    topics: "神经符号人工智能（Neuro-Symbolic AI）、表格基础模型（TFM）与大模型智能体（LLM Agent）。"
+
+  - org: 南京大学物理智能实验室（Physical Intelligence Lab, NJU-PIL，原 NJU-3DV 实验室）
+    url: http://zhuhao.cc/home/
+    logo: /assets/img/logos/nju-pil.svg
+    logo_alt: NJU Physical Intelligence Lab Logo
+    role: 本科生科研
+    period: "2024年9月 &ndash; 2025年11月"
+    advisor_label: 指导教师
+    advisor: 朱昊教授
+    advisor_url: http://zhuhao.cc/home/
+    topics_label: 研究方向
+    topics: "3D 高斯泼溅（3DGS）、可控三维数字人建模（Controllable 3D Human Avatars）。"
+
+education:
+  - period: "2027 年入学"
+    institution: 南京大学
+    location: 江苏苏州
+    detail: '博士研究生，智能科学与技术学院 &middot; 导师：<a href="https://www.lamda.nju.edu.cn/guolz/" target="_blank" rel="noopener noreferrer">郭兰哲教授</a>'
+  - period: "2023 &ndash; 2027"
+    institution: 南京大学
+    location: 江苏苏州
+    detail: "本科，智能科学与技术学院"
+
+service:
+  - label: 审稿人
+    detail: "IJCAI 2025、ECAI 2025、IJCAI-ECAI 2026"
+  - label: 竞赛组织
+    detail: "参与组织 IJCAI 2026 Travel Planning Challenge"
+
+honors:
+  - year: "2026"
+    text: "<strong>人民奖学金二等奖</strong>，南京大学"
+  - year: "2025"
+    text: "<strong>人民奖学金三等奖</strong>，南京大学"
+  - year: "2025"
+    text: "<strong>银奖</strong>，<em>中国国际大学生创新大赛</em>"
+  - year: "2025"
+    text: "<strong>一等奖</strong>，<em>“建行杯”江苏大学生创新大赛</em>"
+  - year: "2025"
+    text: "<strong>国家级大学生创新创业训练计划项目</strong>：<em>高保真可驱动三维数字人建模</em>（负责人）、<em>基于神经符号的开放环境具身任务规划</em>"

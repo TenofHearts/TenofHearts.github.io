@@ -1,0 +1,146 @@
+title: Jin Ye
+profile_name: Jin Ye
+affiliation: School of Intelligent Science and Technology, Nanjing University
+email: yej@smail.nju.edu.cn
+x_url: https://x.com/YeJyn80650
+photo: /assets/img/jinye.jpg
+blog_label: Blog
+switch_label: 中文
+switch_url: /zh/
+blog_url: /gui/
+footer_prefix: "Template inspired by "
+footer_link_text: "Jon Barron"
+footer_suffix: "."
+
+nav_sections:
+  - id: news
+    label: News
+  - id: publications
+    label: Publications
+  - id: experience
+    label: Experience
+  - id: education
+    label: Education
+  - id: service
+    label: Service
+  - id: honors
+    label: Honors
+
+bio:
+  - 'I am an undergraduate student (2023 &ndash; 2027) and an incoming Ph.D. student (2027) in the School of Intelligent Science and Technology at <strong>Nanjing University</strong>, advised by <a href="https://www.lamda.nju.edu.cn/guolz/" target="_blank" rel="noopener noreferrer">Prof. Lan-Zhe Guo</a> in the <a href="https://www.lamda.nju.edu.cn/" target="_blank" rel="noopener noreferrer">LAMDA Group</a>.'
+  - 'My research interests span <strong>LLM Agents</strong>, <strong>Neuro-Symbolic &amp; Multimodal Reasoning</strong>, and <strong>Tabular Foundation Models (TFM)</strong>, guided by three core goals:'
+
+research_goals:
+  - label: Trustworthy &amp; Accurate LLMs
+    text: Making large language models and agents more reliable, accurate, and faithful under real-world constraints.
+  - label: Lightweight Models for Vertical Domains
+    text: Building efficient, lightweight LLMs tailored to specialized vertical fields.
+  - label: Meaningful &amp; Helpful Research
+    text: Creating work that addresses genuine needs and delivers practical value.
+
+section_titles:
+  news: Recent News
+  publications: Publications &amp; Manuscripts
+  experience: Experience
+  education: Education
+  service: Academic Service
+  honors: Honors and Awards
+
+news:
+  - date: "01/2026"
+    text: '<em>Mind the Gap to Trustworthy LLM Agents: A Systematic Evaluation on Constraint Satisfaction for Real-World Travel Planning</em> was accepted to <strong>AAAI 2026 TrustAgent Workshop</strong> and won the <strong>Best Student Paper Award</strong>!'
+  - date: "07/2025"
+    text: '<em>NeSyGeo: A Neuro-Symbolic Framework for Multimodal Geometric Reasoning Data Generation</em> was accepted to <strong>ICML 2025 AI4Math Workshop</strong>!'
+
+publications:
+  - title: "PFN as Policy: TabPFN-Based Game Decision Making and Control"
+    role: Co-First Author
+    venue: Working Paper
+    date: "Sep. 2026 &ndash; Present"
+    description: "Explores using a frozen tabular foundation model (TabPFN) directly as a decision policy via in-context learning without weight updates across discrete games (Pong, Snake, Gomoku) and continuous control tasks, investigating in-context adaptation from teacher demonstrations and self-interaction trajectories."
+
+  - title: "GeoReasoner: An Experience-Driven Multi-Agent Framework for Geometric Reasoning"
+    role: Second Author
+    venue: Preprint / Working Paper
+    date: "Mar. 2026 &ndash; Jul. 2026"
+    description: "Combines experience retrieval and multi-agent collaboration for multimodal geometric reasoning, distilling historical trajectories into reusable code skills and condition&ndash;action&ndash;principle experiences alongside planning, Python/SymPy and visual tool execution, and arbitration (evaluated on MathVista, MathVision, and MathVerse)."
+
+  - title: "SkillBrowser: Selective Skill Exposure for Scalable Skill-Using Agents"
+    role: First Author
+    venue: Preprint / Working Paper
+    date: "Mar. 2026 &ndash; May 2026"
+    description: "Addresses context pollution in large skill libraries via Selective Skill Exposure (SSE), a Meta-Skill mechanism enabling autonomous LLM context management, and hybrid sparse&ndash;dense skill retrieval (SkillGrep) for on-demand skill loading."
+
+  - title: "Mind the Gap to Trustworthy LLM Agents: A Systematic Evaluation on Constraint Satisfaction for Real-World Travel Planning"
+    role: Co-First Author
+    venue: AAAI 2026 TrustAgent Workshop
+    award: Best Student Paper Award
+    description: "Decomposes real-world travel planning into constraint understanding, information gathering, and constrained reasoning, and builds a unified evaluation framework comparing general, multi-agent, and neuro-symbolic agents on generality&ndash;specialty trade-offs and reliability."
+
+  - title: "NeSyGeo: A Neuro-Symbolic Framework for Multimodal Geometric Reasoning Data Generation"
+    role: Co-First Author
+    venue: ICML 2025 AI4Math Workshop
+    date: "2025"
+    description: "Combines a geometry domain-specific language with multimodal synthesis to generate diverse geometric figures and reasoning QA pairs for SFT and RL fine-tuning of multimodal LLMs."
+
+experience:
+  - org: Ant Group
+    url: https://www.antgroup.com/
+    logo: /assets/img/logos/antgroup.svg
+    logo_alt: Ant Group Logo
+    role: Research Intern
+    period: "Nov. 2026 &ndash; Present"
+    topics_label: Topics
+    topics: "Tabular Foundation Models (TFM)."
+
+  - org: LAMDA Group, Nanjing University
+    url: https://www.lamda.nju.edu.cn/
+    logo: /assets/img/logos/lamda.svg
+    logo_alt: LAMDA Group Logo
+    role: Research Assistant
+    period: "Sep. 2024 &ndash; Present"
+    advisor_label: Research Advisor
+    advisor: Prof. Lan-Zhe Guo
+    advisor_url: https://www.lamda.nju.edu.cn/guolz/
+    topics_label: Topics
+    topics: "Neuro-Symbolic AI, Tabular Foundation Models (TFM), and LLM Agents."
+
+  - org: Physical Intelligence Lab (NJU-PIL, formerly NJU-3DV Lab), Nanjing University
+    url: http://zhuhao.cc/home/
+    logo: /assets/img/logos/nju-pil.svg
+    logo_alt: NJU Physical Intelligence Lab Logo
+    role: Undergraduate Researcher
+    period: "Sep. 2024 &ndash; Nov. 2025"
+    advisor_label: Research Advisor
+    advisor: Prof. Hao Zhu
+    advisor_url: http://zhuhao.cc/home/
+    topics_label: Topics
+    topics: "3D Gaussian Splatting (3DGS), Controllable 3D Human Avatars, and Digital Human Modeling."
+
+education:
+  - period: "2027 &ndash;"
+    institution: Nanjing University
+    location: Suzhou, China
+    detail: 'Incoming Ph.D. Student, School of Intelligent Science and Technology &middot; Advisor: <a href="https://www.lamda.nju.edu.cn/guolz/" target="_blank" rel="noopener noreferrer">Prof. Lan-Zhe Guo</a>'
+  - period: "2023 &ndash; 2027"
+    institution: Nanjing University
+    location: Suzhou, China
+    detail: "B.Eng. Candidate, School of Intelligent Science and Technology"
+
+service:
+  - label: Reviewer
+    detail: "IJCAI 2025, ECAI 2025, IJCAI-ECAI 2026"
+  - label: Organizer
+    detail: "IJCAI 2026 Travel Planning Challenge"
+
+honors:
+  - year: "2026"
+    text: "<strong>Second-Class People's Scholarship</strong>, Nanjing University"
+  - year: "2025"
+    text: "<strong>Third-Class People's Scholarship</strong>, Nanjing University"
+  - year: "2025"
+    text: "<strong>Silver Award</strong>, <em>China International College Students' Innovation Competition</em>"
+  - year: "2025"
+    text: "<strong>First Prize</strong>, <em>\"CCB Cup\" Jiangsu College Students Innovation Competition</em>"
+  - year: "2025"
+    text: "<strong>National College Students' Innovation and Entrepreneurship Training Program</strong> &mdash; <em>High-Fidelity Controllable 3D Digital Human Modeling</em> (Project Leader) &amp; <em>Neuro-Symbolic Based Embodied Task Planning in Open Environments</em>"

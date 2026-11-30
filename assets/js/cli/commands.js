@@ -2,7 +2,7 @@ import { renderCategoryList, renderPostList } from './posts.js';
 import { CliPath } from './path.js';
 import { parsePipeline } from './parse.js';
 
-export function createCommandRunner({ commands, posts, reader, about, terminal, guiUrl, language, languageUrls, switchLanguage, initialPath }) {
+export function createCommandRunner({ commands, posts, reader, aboutUrl, terminal, guiUrl, language, languageUrls, switchLanguage, initialPath }) {
   let currentPath = initialPath && posts.category(initialPath.category || '') ? initialPath : new CliPath();
   let numberedPosts = posts.inCategory(currentPath.category);
   terminal.setWorkingDirectory(currentPath.toString());
@@ -19,7 +19,7 @@ export function createCommandRunner({ commands, posts, reader, about, terminal, 
     }
     const [command, ...words] = source;
     const argument = words.join(' ');
-    if (piped && ([commands.clear, commands.cd, commands.gui, commands.less].includes(command) ||
+    if (piped && ([commands.clear, commands.cd, commands.gui, commands.about, commands.less].includes(command) ||
         (command === commands.lang && argument && argument !== language))) {
       return terminal.appendText(`${command}: cannot pipe this command`);
     }
@@ -36,7 +36,7 @@ export function createCommandRunner({ commands, posts, reader, about, terminal, 
     }
     if (command === commands.help) return write(terminal.helpText(commands, language));
     if (command === commands.pwd) return write(currentPath.toString());
-    if (command === commands.about) return terminal.openPager(about());
+    if (command === commands.about) return location.assign(aboutUrl);
     if (command === commands.find && argument) {
       const matches = posts.find(argument).filter(post => !currentPath.isCategory || post.category === currentPath.category);
       if (matches.length) return listPosts(matches, write);

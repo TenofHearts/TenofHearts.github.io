@@ -1,0 +1,207 @@
+---
+---
+{% assign current_lang = page.lang | default: site.active_lang | default: 'en' %}
+{% if current_lang == 'en' %}
+  {% assign d = site.data.academic_en %}
+{% else %}
+  {% assign d = site.data.academic_zh %}
+{% endif %}
+{% assign contact_email = d.email | default: site.social-network-links.email %}
+<!doctype html>
+<html lang="{{ current_lang }}">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="icon" href="{{ site.favicon | default: '/assets/img/Profile.ico' | relative_url }}" type="image/x-icon">
+  <title>{{ d.title | default: site.author }}</title>
+  <meta name="author" content="{{ d.profile_name | default: site.author }}">
+  <meta name="description" content="{{ d.affiliation | default: site.author }}">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Lato:ital,wght@0,400;0,700;1,400;1,700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="{{ '/assets/css/academic.css' | relative_url }}">
+</head>
+<body>
+  <header class="academic-nav">
+    <div class="academic-nav-inner">
+      <nav class="academic-nav-sections" aria-label="Page sections">
+        {% for section in d.nav_sections %}
+          <a href="#{{ section.id }}">{{ section.label }}</a>
+        {% endfor %}
+      </nav>
+      <div class="academic-nav-actions">
+        <a class="academic-blog-btn" href="{{ d.blog_url | relative_url }}">{{ d.blog_label }}</a>
+        <a class="academic-lang-link" {% static_href %}href="{{ d.switch_url | relative_url }}"{% endstatic_href %}>{{ d.switch_label }}</a>
+      </div>
+    </div>
+  </header>
+
+  <main class="academic-container">
+    <section class="academic-profile">
+      <div class="academic-profile-text">
+        <h1 class="academic-name">{{ d.profile_name | default: site.author }}</h1>
+        {% if d.affiliation %}
+          <p class="academic-affiliation">{{ d.affiliation }}</p>
+        {% endif %}
+        {% for paragraph in d.bio %}
+          <p>{{ paragraph }}</p>
+        {% endfor %}
+        {% if d.research_goals and d.research_goals.size > 0 %}
+        <ul class="academic-goals">
+          {% for goal in d.research_goals %}
+            <li><strong>{{ goal.label }}:</strong> {{ goal.text }}</li>
+          {% endfor %}
+        </ul>
+        {% endif %}
+        <p class="academic-links">
+          {% if contact_email %}
+            <a href="mailto:{{ contact_email }}">Email</a>
+          {% endif %}
+          {% if site.social-network-links.github %}
+            &nbsp;/&nbsp;
+            <a href="{{ site.social-network-links.github }}" target="_blank" rel="noopener noreferrer">GitHub</a>
+          {% endif %}
+          {% if d.x_url %}
+            &nbsp;/&nbsp;
+            <a href="{{ d.x_url }}" target="_blank" rel="noopener noreferrer">X</a>
+          {% endif %}
+        </p>
+      </div>
+      {% assign profile_photo = d.photo | default: site.avatar %}
+      {% if profile_photo %}
+      <div class="academic-profile-photo">
+        <a href="{{ profile_photo | relative_url }}">
+          <img src="{{ profile_photo | relative_url }}" alt="{{ d.profile_name | default: site.author }}">
+        </a>
+      </div>
+      {% endif %}
+    </section>
+
+    <div class="academic-content">
+      {% if d.news and d.news.size > 0 %}
+      <hr>
+      <section aria-labelledby="news">
+        <h2 id="news">{{ d.section_titles.news }}</h2>
+        <ul class="academic-news-list">
+          {% for item in d.news %}
+          <li>
+            <span class="academic-date-tag">[{{ item.date }}]</span>{{ item.text }}
+          </li>
+          {% endfor %}
+        </ul>
+      </section>
+      {% endif %}
+
+      <hr>
+      <section aria-labelledby="publications">
+        <h2 id="publications">{{ d.section_titles.publications }}</h2>
+        {% for pub in d.publications %}
+        <article class="academic-item">
+          <div class="academic-item-title">
+            {% if pub.url %}
+              <a href="{{ pub.url }}" target="_blank" rel="noopener noreferrer">{{ pub.title }}</a>
+            {% else %}
+              {{ pub.title }}
+            {% endif %}
+          </div>
+          <div class="academic-item-meta">
+            {{- pub.role -}}
+            {%- if pub.venue %} &middot; <span class="academic-item-venue">{{ pub.venue }}</span>{% endif -%}
+            {%- if pub.date %}, {{ pub.date }}{% endif -%}
+            {%- if pub.award %} &middot; <span class="academic-award-tag">{{ pub.award }}</span>{% endif -%}
+          </div>
+          {% if pub.description %}
+            <p class="academic-item-desc">{{ pub.description }}</p>
+          {% endif %}
+          {% if pub.links %}
+            <p class="academic-item-links">
+              {% for link in pub.links %}
+                <a href="{{ link.url }}" target="_blank" rel="noopener noreferrer">{{ link.label }}</a>{% unless forloop.last %} &nbsp;/&nbsp; {% endunless %}
+              {% endfor %}
+            </p>
+          {% endif %}
+        </article>
+        {% endfor %}
+      </section>
+
+      <hr>
+      <section aria-labelledby="experience">
+        <h2 id="experience">{{ d.section_titles.experience }}</h2>
+        <div class="experience-list">
+          {% for exp in d.experience %}
+          <article class="experience-entry">
+            <a class="experience-logo-card" href="{{ exp.url }}" target="_blank" rel="noopener noreferrer">
+              <img src="{{ exp.logo | relative_url }}" alt="{{ exp.logo_alt | default: exp.org }}">
+            </a>
+            <div class="experience-details">
+              <h4>
+                <a href="{{ exp.url }}" target="_blank" rel="noopener noreferrer">{{ exp.org }}</a>
+              </h4>
+              <p class="experience-meta">
+                {{ exp.role }} &middot; {{ exp.period }}
+              </p>
+              <p class="experience-topics">
+                <em>{{ exp.topics_label }}:</em> {{ exp.topics }}
+              </p>
+              {% if exp.advisor %}
+              <p class="experience-advisor">
+                <strong>{{ exp.advisor_label }}:</strong>
+                {% if exp.advisor_url %}
+                  <a href="{{ exp.advisor_url }}" target="_blank" rel="noopener noreferrer">{{ exp.advisor }}</a>
+                {% else %}
+                  {{ exp.advisor }}
+                {% endif %}
+              </p>
+              {% endif %}
+            </div>
+          </article>
+          {% endfor %}
+        </div>
+      </section>
+
+      <hr>
+      <section aria-labelledby="education">
+        <h2 id="education">{{ d.section_titles.education }}</h2>
+        <ul class="academic-list">
+          {% for edu in d.education %}
+          <li>
+            <span class="academic-list-year">{{ edu.period }}</span>
+            <strong>{{ edu.institution }}</strong>{% if edu.location %}, {{ edu.location }}{% endif %}<br>
+            {{ edu.detail }}
+          </li>
+          {% endfor %}
+        </ul>
+      </section>
+
+      <hr>
+      <section aria-labelledby="service">
+        <h2 id="service">{{ d.section_titles.service }}</h2>
+        <ul>
+          {% for item in d.service %}
+          <li><strong>{{ item.label }}:</strong> {{ item.detail }}</li>
+          {% endfor %}
+        </ul>
+      </section>
+
+      <hr>
+      <section aria-labelledby="honors">
+        <h2 id="honors">{{ d.section_titles.honors }}</h2>
+        <ul class="academic-list">
+          {% for honor in d.honors %}
+          <li>
+            <span class="academic-list-year">{{ honor.year }}</span>
+            {{ honor.text }}
+          </li>
+          {% endfor %}
+        </ul>
+      </section>
+    </div>
+
+    <footer class="academic-footer">
+      <p>
+        {{ d.footer_prefix }}<a href="https://jonbarron.info/" target="_blank" rel="noopener noreferrer">{{ d.footer_link_text }}</a>{{ d.footer_suffix }}
+      </p>
+    </footer>
+  </main>
+</body>
+</html>

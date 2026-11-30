@@ -2,14 +2,13 @@
     class="navbar navbar-expand-xl navbar-light fixed-top navbar-custom {% if page.nav-short %}top-nav-short-permanent{% else %}top-nav-regular{% endif %}">
 
     {% assign current_lang = page.lang | default: site.active_lang %}
-    {% if current_lang != 'en' and (page.url contains '/en/' or page.path contains '-en.' or page.path contains '.en.')
-    %}
-    {% assign current_lang = 'en' %}
+    {% if current_lang != 'zh' and page.url contains '/zh/' %}
+    {% assign current_lang = 'zh' %}
     {% endif %}
 
     {% assign home_url = '/gui/' %}
-    {% if current_lang == 'en' %}
-    {% assign home_url = '/en/gui/' %}
+    {% if current_lang == 'zh' %}
+    {% assign home_url = '/zh/gui/' %}
     {% endif %}
 
     {%- if site.title-img -%}
@@ -58,8 +57,8 @@
             {%- endfor -%}
 
             {% assign cli_url = '/cli/' %}
-            {% if current_lang == 'en' %}
-            {% assign cli_url = '/en/cli/' %}
+            {% if current_lang == 'zh' %}
+            {% assign cli_url = '/zh/cli/' %}
             {% endif %}
             <li class="nav-item nav-cli-entry">
                 <a class="nav-link" href="{{ cli_url | relative_url }}">CLI</a>
@@ -68,19 +67,24 @@
             <li class="nav-item">
                 {% if current_lang == "en" %}
                 {% assign zh_url = page.url %}
-                {% if zh_url == '/en' or zh_url == '/en/' %}
-                {% assign zh_url = '/gui/' %}
-                {% elsif zh_url contains '/en/' %}
-                {% assign zh_url = zh_url | replace_first: '/en/', '/' %}
-                {% endif %}
+                {% if zh_url == '/' or zh_url == '/gui/' %}
+                {% assign zh_url = '/zh/gui/' %}
+                {% else %}
                 {% assign zh_url = zh_url | replace: '-en/', '/' | replace: '-en.html', '.html' %}
-                <a class="nav-link" href="{{ zh_url | relative_url }}" data-switch-url="{{ zh_url | relative_url }}"
+                {% unless zh_url contains '/zh/' %}
+                {% assign zh_url = '/zh' | append: zh_url %}
+                {% endunless %}
+                {% endif %}
+                <a class="nav-link" {% static_href %}href="{{ zh_url | relative_url }}"{% endstatic_href %} data-switch-url="{{ zh_url | relative_url }}"
                     onclick="window.location.href=this.getAttribute('data-switch-url'); return false;">中</a>
                 {% else %}
                 {% assign en_url = page.url %}
-                {% if en_url == '/' or en_url == '/gui/' %}
-                {% assign en_url = '/en/gui/' %}
+                {% if en_url == '/zh' or en_url == '/zh/' or en_url == '/zh/gui/' or en_url == '/gui/' %}
+                {% assign en_url = '/gui/' %}
                 {% else %}
+                {% if en_url contains '/zh/' %}
+                {% assign en_url = en_url | replace_first: '/zh/', '/' %}
+                {% endif %}
                 {% if page.path contains '_posts/' %}
                 {% unless page.path contains '-en.' %}
                 {% assign post_file = page.path | split: '/' | last %}
@@ -88,11 +92,8 @@
                 {% assign en_url = '/' | append: post_slug | append: '-en/' %}
                 {% endunless %}
                 {% endif %}
-                {% unless en_url contains '/en/' %}
-                {% assign en_url = '/en' | append: en_url %}
-                {% endunless %}
                 {% endif %}
-                <a class="nav-link" href="{{ en_url | relative_url }}" data-switch-url="{{ en_url | relative_url }}"
+                <a class="nav-link" {% static_href %}href="{{ en_url | relative_url }}"{% endstatic_href %} data-switch-url="{{ en_url | relative_url }}"
                     onclick="window.location.href=this.getAttribute('data-switch-url'); return false;">EN</a>
                 {% endif %}
             </li>

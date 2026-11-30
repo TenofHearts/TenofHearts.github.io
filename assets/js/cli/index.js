@@ -1,6 +1,6 @@
 import { cliConfig } from './config.js';
 import { createPostIndex } from './posts.js';
-import { renderAbout, renderPost } from './reader.js';
+import { renderPost } from './reader.js';
 import { createCommandRunner } from './commands.js';
 import { createTerminal } from './terminal.js';
 import { createCompletion } from './completion.js';
@@ -13,10 +13,9 @@ let runner, completion;
 
 function useEdition(edition, language, initialPath) {
   const posts = createPostIndex(edition, cliConfig.selectors);
-  const aboutTemplate = edition.querySelector(cliConfig.selectors.aboutContent);
   runner = createCommandRunner({
     commands: cliConfig.commands, posts, reader: renderPost, terminal,
-    about: () => renderAbout(edition.dataset.cliAboutTitle, aboutTemplate, new URL(edition.dataset.cliAboutUrl, document.baseURI)),
+    aboutUrl: edition.dataset.cliAboutUrl,
     guiUrl: edition.dataset.cliGuiUrl, language, languageUrls, switchLanguage, initialPath
   });
   completion = createCompletion({ input, languages: Object.keys(languageUrls), commands: cliConfig.commands, posts, getPath: runner.getPath });
