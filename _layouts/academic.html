@@ -104,10 +104,13 @@
               {{ pub.title }}
             {% endif %}
           </div>
+          {% if pub.authors %}
+          <div class="academic-item-authors">{{ pub.authors }}</div>
+          {% endif %}
           <div class="academic-item-meta">
-            {{- pub.role -}}
-            {%- if pub.venue %} &middot; <span class="academic-item-venue">{{ pub.venue }}</span>{% endif -%}
-            {%- if pub.date %}, {{ pub.date }}{% endif -%}
+            {%- unless pub.authors %}{{ pub.role }}{% endunless -%}
+            {%- if pub.venue %}{% unless pub.authors %} &middot; {% endunless %}<span class="academic-item-venue">{{ pub.venue }}</span>{% endif -%}
+            {%- if pub.date %}{% if pub.venue %}, {% elsif pub.authors == nil and pub.role %} &middot; {% endif %}{{ pub.date }}{% endif -%}
             {%- if pub.award %} &middot; <span class="academic-award-tag">{{ pub.award }}</span>{% endif -%}
           </div>
           {% if pub.description %}

@@ -221,6 +221,16 @@ a:focus {
   line-height: 1.45;
 }
 
+.academic-item-authors {
+  font-size: 13.5px;
+  color: #222222;
+  margin-top: 2px;
+}
+
+.academic-item-authors strong {
+  color: #000000;
+}
+
 .academic-item-meta {
   font-size: 13.5px;
   color: #444444;

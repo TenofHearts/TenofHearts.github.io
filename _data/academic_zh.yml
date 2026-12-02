@@ -56,31 +56,34 @@ publications:
   - title: "PFN as Policy：基于 TabPFN 的游戏决策与控制"
     role: 共同第一作者
     venue: 在研工作
-    date: "2026年9月 &ndash; 至今"
     description: "探索将冻结的表格基础模型（TabPFN）直接作为决策策略，在不更新模型权重的情况下利用上下文学习执行 Pong、贪吃蛇、五子棋等离散游戏与连续控制任务，并研究结合教师示范与自主交互经验的上下文策略适应。"
 
   - title: "GeoReasoner：基于经验驱动的多智能体几何推理框架"
+    authors: "Zi-Kang Wang, <strong>Jin Ye</strong>, Lan-Zhe Guo"
     role: 第二作者
     venue: 研究论文
-    date: "2026年3月 &ndash; 2026年7月"
     description: "面向多模态几何推理，结合经验检索与多智能体协作，从历史解题轨迹中提炼代码技能与“条件—动作—原理”经验，构建规划、Python/SymPy 与视觉工具执行及评判仲裁流程，并在 MathVista、MathVision 与 MathVerse 上开展评估。"
 
   - title: "SkillBrowser: Selective Skill Exposure for Scalable Skill-Using Agents"
+    url: https://arxiv.org/abs/2610.23554
+    authors: "<strong>Jin Ye</strong>, Yifan Jiang, Lan-Zhe Guo"
     role: 第一作者
     venue: 研究论文
-    date: "2026年3月 &ndash; 2026年5月"
     description: "聚焦大规模技能库下的智能体上下文管理问题，提出选择性技能暴露（SSE）、由 LLM 自主决策的 Meta-Skill 管理机制，以及融合稀疏与稠密检索的 SkillGrep，实现按需技能发现与加载。"
 
   - title: "Mind the Gap to Trustworthy LLM Agents: A Systematic Evaluation on Constraint Satisfaction for Real-World Travel Planning"
+    url: https://openreview.net/forum?id=SXKIaWTe4N
+    authors: "Bo-Wen Zhang*, <strong>Jin Ye</strong>*, Jie-Jing Shao, Yu-Feng Li, Lan-Zhe Guo"
     role: 共同第一作者
     venue: AAAI 2026 TrustAgent Workshop
     award: Best Student Paper Award
     description: "以真实旅行规划为场景，将规划过程分解为约束理解、信息获取与约束下推理，搭建统一框架复现并对比通用智能体、多智能体与神经符号方法，分析通用性与领域适应性的权衡及可靠性提升路径。"
 
   - title: "NeSyGeo: A Neuro-Symbolic Framework for Multimodal Geometric Reasoning Data Generation"
+    url: https://arxiv.org/abs/2505.17121
+    authors: "Weiming Wu*, <strong>Jin Ye</strong>*, Zi-Kang Wang, Zhi Zhou, Yu-Feng Li, Lan-Zhe Guo"
     role: 共同第一作者
     venue: ICML 2025 AI4Math Workshop
-    date: "2025"
     description: "结合几何领域专用语言与多模态合成生成丰富的几何图形与推理问答数据，用于多模态大模型的监督微调（SFT）与强化学习（RL）微调，提升模型的几何推理能力。"
 
 experience:

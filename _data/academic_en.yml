@@ -56,31 +56,34 @@ publications:
   - title: "PFN as Policy: TabPFN-Based Game Decision Making and Control"
     role: Co-First Author
     venue: Working Paper
-    date: "Sep. 2026 &ndash; Present"
     description: "Explores using a frozen tabular foundation model (TabPFN) directly as a decision policy via in-context learning without weight updates across discrete games (Pong, Snake, Gomoku) and continuous control tasks, investigating in-context adaptation from teacher demonstrations and self-interaction trajectories."
 
   - title: "GeoReasoner: An Experience-Driven Multi-Agent Framework for Geometric Reasoning"
+    authors: "Zi-Kang Wang, <strong>Jin Ye</strong>, Lan-Zhe Guo"
     role: Second Author
     venue: Preprint / Working Paper
-    date: "Mar. 2026 &ndash; Jul. 2026"
     description: "Combines experience retrieval and multi-agent collaboration for multimodal geometric reasoning, distilling historical trajectories into reusable code skills and condition&ndash;action&ndash;principle experiences alongside planning, Python/SymPy and visual tool execution, and arbitration (evaluated on MathVista, MathVision, and MathVerse)."
 
   - title: "SkillBrowser: Selective Skill Exposure for Scalable Skill-Using Agents"
+    url: https://arxiv.org/abs/2610.23554
+    authors: "<strong>Jin Ye</strong>, Yifan Jiang, Lan-Zhe Guo"
     role: First Author
     venue: Preprint / Working Paper
-    date: "Mar. 2026 &ndash; May 2026"
     description: "Addresses context pollution in large skill libraries via Selective Skill Exposure (SSE), a Meta-Skill mechanism enabling autonomous LLM context management, and hybrid sparse&ndash;dense skill retrieval (SkillGrep) for on-demand skill loading."
 
   - title: "Mind the Gap to Trustworthy LLM Agents: A Systematic Evaluation on Constraint Satisfaction for Real-World Travel Planning"
+    url: https://openreview.net/forum?id=SXKIaWTe4N
+    authors: "Bo-Wen Zhang*, <strong>Jin Ye</strong>*, Jie-Jing Shao, Yu-Feng Li, Lan-Zhe Guo"
     role: Co-First Author
     venue: AAAI 2026 TrustAgent Workshop
     award: Best Student Paper Award
     description: "Decomposes real-world travel planning into constraint understanding, information gathering, and constrained reasoning, and builds a unified evaluation framework comparing general, multi-agent, and neuro-symbolic agents on generality&ndash;specialty trade-offs and reliability."
 
   - title: "NeSyGeo: A Neuro-Symbolic Framework for Multimodal Geometric Reasoning Data Generation"
+    url: https://arxiv.org/abs/2505.17121
+    authors: "Weiming Wu*, <strong>Jin Ye</strong>*, Zi-Kang Wang, Zhi Zhou, Yu-Feng Li, Lan-Zhe Guo"
     role: Co-First Author
     venue: ICML 2025 AI4Math Workshop
-    date: "2025"
     description: "Combines a geometry domain-specific language with multimodal synthesis to generate diverse geometric figures and reasoning QA pairs for SFT and RL fine-tuning of multimodal LLMs."
 
 experience:
